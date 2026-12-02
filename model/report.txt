@@ -1,8 +1,8 @@
-Held-back flights: 462 arrivals, 138 departures (model trained on 24844 + 7233, 2026-09-02 → 2026-10-19)
+Held-back flights: 443 arrivals, 157 departures (model trained on 23466 + 7502, 2026-10-02 → 2026-11-18)
 how far off the prediction was (average · 9 in 10 within):
-arrivals   +10s   straight line 612 m · 861 m   defaults 600 m · 861 m   model 619 m · 865 m   | height: 172 / 186 / 198 ft
-arrivals   +20s   straight line 1229 m · 1723 m   defaults 1208 m · 1723 m   model 1277 m · 1846 m   | height: 177 / 215 / 251 ft
-arrivals   +30s   straight line 1850 m · 2584 m   defaults 1824 m · 2601 m   model 1950 m · 2874 m   | height: 186 / 251 / 312 ft
-departures +10s   straight line 54 m · 90 m   defaults 65 m · 145 m   model 62 m · 131 m   | height: 20 / 23 / 22 ft
-departures +20s   straight line 113 m · 179 m   defaults 126 m · 403 m   model 137 m · 383 m   | height: 23 / 30 / 28 ft
-departures +30s   straight line 178 m · 331 m   defaults 189 m · 731 m   model 217 m · 686 m   | height: 28 / 39 / 36 ft
+arrivals   +10s   straight line 345 m · 780 m   defaults 394 m · 782 m   model 399 m · 796 m   | height: 102 / 127 / 122 ft
+arrivals   +20s   straight line 703 m · 1561 m   defaults 834 m · 1666 m   model 854 m · 1720 m   | height: 122 / 194 / 188 ft
+arrivals   +30s   straight line 1072 m · 2347 m   defaults 1307 m · 2580 m   model 1349 m · 2580 m   | height: 153 / 301 / 305 ft
+departures +10s   straight line 134 m · 754 m   defaults 139 m · 754 m   model 136 m · 644 m   | height: 15 / 33 / 24 ft
+departures +20s   straight line 281 m · 1507 m   defaults 295 m · 1508 m   model 299 m · 1507 m   | height: 23 / 66 / 59 ft
+departures +30s   straight line 437 m · 2261 m   defaults 467 m · 2305 m   model 477 m · 2338 m   | height: 33 / 100 / 112 ft
